@@ -1,0 +1,2 @@
+terbaik,runner_up,f1_terbaik,f1_runner_up,hanya_terbaik_benar,hanya_runner_up_benar,p_value,signifikan
+KNN-GA,RF-Default,0.847031896018291,0.8424790453775962,6,5,1.0,False

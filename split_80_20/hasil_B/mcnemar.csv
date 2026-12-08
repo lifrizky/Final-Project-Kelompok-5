@@ -1,0 +1,2 @@
+terbaik,runner_up,f1_terbaik,f1_runner_up,hanya_terbaik_benar,hanya_runner_up_benar,p_value,signifikan
+RF-GA,SVM-GA,0.7058995205336669,0.674074074074074,9,7,0.803619384765625,False

@@ -1,0 +1,11 @@
+# Environment
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Folder kerja lokal (laporan, draft, notebook lama)
+coba/
+etc/
+
+# Metadata unduhan Windows
+*Zone.Identifier

@@ -1,0 +1,6 @@
+model,hanya_GA_benar,hanya_Default_benar,p_value,signifikan
+DT,17,21,0.6271025701571489,False
+RF,3,2,1.0,False
+SVM,9,21,0.042773945257067694,True
+KNN,14,11,0.6900379657745361,False
+ANN,22,10,0.050102459732443094,False

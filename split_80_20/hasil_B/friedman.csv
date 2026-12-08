@@ -1,0 +1,2 @@
+method,chi2,p_value,cd,rank_DT,rank_RF,rank_SVM,rank_KNN,rank_ANN
+GA,33.71199999999999,8.537218371817632e-07,0.8625979954983247,2.96,2.7,2.2,3.96,3.18
