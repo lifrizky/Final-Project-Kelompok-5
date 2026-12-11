@@ -17,7 +17,7 @@ split_80_20/  split_70_30/  split_60_40/   (isi sama)
 ringkasan.ipynb           perbandingan semua split dan skenario
 s1_reproduksi.ipynb       S1: reproduksi Setiawan et al. (DT, RF; Default, Grid; tanpa SMOTE; 80:20 dan 75:25)
   hasil_s1/               CSV hasil S1
-pso.ipynb                 eksperimen tambahan PSO vs GA (tidak masuk paper; GA dibaca dari hasil_*)
+pso.ipynb                 perbandingan tambahan PSO vs GA (subbab 4.6 paper; GA dibaca dari hasil_*)
   hasil_pso/              CSV hasil PSO
 data/raw/                 dataset UCI Maternal Health Risk
 ```
